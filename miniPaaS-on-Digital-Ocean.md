@@ -1,4 +1,4 @@
-Running `miniPaaS on Digital Ocean is a relatively simple task. 
+Running `miniPaaS` on Digital Ocean is a relatively simple task. 
 
 **Setting up the remote server on [Digital Ocean](https://m.do.co/c/d248e1e45937):**
 
